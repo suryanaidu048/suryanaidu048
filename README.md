@@ -4,7 +4,7 @@ Full-Stack Developer | Product • Web • Mobile
 </h3>
 
 # 💫 About Me
-I'm a **final-year Computer Science undergraduate** at **Vishnu Institute of Technology**, building real products across web and mobile — with a product mindset, from problem discovery to shipped MVP.
+I'm a **Computer Science graduate** from **Vishnu Institute of Technology**, building real products across web and mobile — with a product mindset, from problem discovery to shipped MVP.
 
 I like taking an idea from a problem to a working product: backend + frontend, shipped and used by real people.
 
