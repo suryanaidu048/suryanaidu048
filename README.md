@@ -1,21 +1,12 @@
 <h1 align="center">Hi 👋, I'm Gajula Surya Teja</h1>
 <h3 align="center">
-Aspiring Product Manager | Tech • Strategy • Execution • Community Builder
+Full-Stack & IoT Developer | AR • Web • Embedded
 </h3>
 
 # 💫 About Me
-I’m a **final-year Computer Science undergraduate** at **Vishnu Institute of Technology**, actively transitioning into **Product Management**.
+I'm a **final-year Computer Science undergraduate** at **Vishnu Institute of Technology**, building real products across web, mobile, AR, and IoT — and learning product thinking along the way.
 
-I come from a **strong technical background** and have spent the last few years building products, leading teams, running large-scale tech events, and working closely with users. What excites me most is **identifying real problems, shaping solutions, and driving execution end-to-end**.
-
----
-
-## 🧭 Product Mindset
-- 🧠 Strong at **problem discovery**, user understanding, and solution framing  
-- 🔍 Experience converting **ideas → MVPs → real usage**
-- 🤝 Comfortable working across **engineering, design, and stakeholders**
-- 📊 Data-aware and outcome-driven, not feature-driven
-- 🚀 Bias toward **execution and ownership**
+I like taking an idea from a problem to a working system: hardware + backend + frontend, shipped and used by real people.
 
 ---
 
@@ -27,73 +18,51 @@ I come from a **strong technical background** and have spent the last few years 
 
 ---
 
-## 🛠️ Core Skills
+## 🛠️ Stack
 
-### 📦 Product & Strategy
-- Product Thinking & Roadmapping  
-- User Research & Problem Validation  
-- MVP Definition & Prioritization  
-- Stakeholder Communication  
-- Metrics & Impact Evaluation  
-- Community & Ecosystem Building  
+- **Languages:** C, Python, Java, JavaScript, TypeScript, C#, Dart
+- **Web / Mobile:** React, Next.js, Tailwind, Vite, Flutter, HTML, CSS
+- **Backend / Cloud:** Node.js, Express, Firebase (Auth, Firestore, Realtime DB, Storage), Python
+- **IoT & AR:** ESP8266 / ESP32, DHT11 / DHT22, Unity, AR Foundation, ARCore
+- **Tools:** Git, GitHub, Figma
 
 ---
 
-### ⚙️ Technical Foundation
-*(Used to collaborate better with engineers and make realistic product decisions)*
+## 🚀 Featured Projects
 
-- Programming: **C, Python, Java**
-- Web: **HTML, CSS, JavaScript, React**
-- IoT & Systems: **ESP8266 / ESP32, Sensors**
-- Tools: **Git, GitHub, WordPress, cPanel**
-- Design & Prototyping: **Figma, Canva**
+### **Lexica-AR** — AR Learning App
+Android app that turns static PDFs into interactive AR. Scan a page, get a video overlay anchored to the text. Unity + C# + ARCore, Firebase backend.
+→ [Lexica-AR](https://github.com/suryanaidu048/Lexica-AR)
 
----
+### **MediGuard Edge** — IoT Medicine Monitoring
+ESP32-C3 + DHT22 medicine-storage monitor with excursion detection, offline buffer, and MQTT. Built for CraftifAI Hackathon.
+→ [CraftifAI_Hackathon_medicinemonitoring](https://github.com/suryanaidu048/CraftifAI_Hackathon_medicinemonitoring)
 
-## 🚀 Product-Oriented Projects
+### **Eco-Aqua** — IoT Water Monitoring
+Real-time pH / turbidity / DO monitoring for rural & semi-urban users, with Firestore reports. SDG 6. Express + EJS + Firebase.
+→ [Eco-Aqua](https://github.com/suryanaidu048/Eco-Aqua) *(private)*
 
-### **Lexica-AR | AR-based Learning Product**
-- Identified the problem of **low conceptual clarity** in traditional learning
-- Defined a solution to convert **static PDFs into interactive AR content**
-- Balanced feasibility, usability, and scalability
-- Focused on improving engagement and learning outcomes
+### **suryaedesk** — IoT Desk Command Centre
+Flutter Web + ESP8266 desk system: live temp/humidity, 8 eSocket controls, Pomodoro synced to a physical LCD, Firebase.
+→ [suryaedesk](https://github.com/suryanaidu048/suryaedesk) *(private)*
 
-### **Eco Aqua | IoT Water Monitoring System**
-- Addressed water quality transparency for **rural & semi-urban users**
-- Defined key metrics (pH, turbidity, DO) aligned with real needs
-- Designed real-time monitoring for actionable insights
-- Aligned with **SDG Goal 6**
+### **VCEMS-CLIENT** — Energy Management
+React 18 + Vite dashboard for real-time power monitoring (kW / kWh / kVA / PF) across PCC1–3, with charts, gauges, and alerts.
+→ [VCEMS-CLIENT](https://github.com/suryanaidu048/VCEMS-CLIENT)
 
-### **Neonatix | Smart Infant Monitoring**
-- Built around a **critical user problem: neonatal safety**
-- Defined alerting logic for abnormal conditions
-- Focused on reliability, response time, and caregiver trust
-
-### **Prudhvi Punirv | River Waste Management**
-- Tackled a civic & environmental problem at scale
-- Designed a solution minimizing manual intervention
-- Extended product thinking into **recycling & circular economy**
+### **EcoBazar** — E-commerce
+Eco-friendly shop in Next.js + Tailwind + Firebase, with cart, auth, and admin dashboard.
+→ [E-commerce-Website](https://github.com/suryanaidu048/E-commerce-Website)
 
 ---
 
-## 🏆 Leadership & Execution Experience
+## 🏆 Leadership
 
-### **President, E-Cell – Vishnu Institute of Technology**
-- Built the organization from **0 → 50+ active members**
-- Led **innoVIT**, a hackathon with **1000+ participants**
-- Organized **Tech Sprouts**, attracting **20,000+ visitors**
-- Launched recurring startup case study initiatives
-- Mentored team leads and ensured ownership-driven execution
+- **President, E-Cell, Vishnu Institute of Technology** — built 0 → 50+ members; led innoVIT (1000+ participants) and Tech Sprouts (20,000+ visitors)
+- **Event Management Lead, Google Developer Group (GDG)**
+- **Developer, Vishva TBI** — worked on the official website with stakeholders
 
-### **Event Management Lead, Google Developer Group (GDG)**
-- Owned planning and execution of large-scale tech events
-- Worked with speakers, sponsors, and internal teams
-- Managed timelines, logistics, outreach, and risk
-
-### **Developer, Vishva TBI**
-- Worked closely with stakeholders to improve the official website
-- Balanced user experience, technical constraints, and delivery timelines
-- Iterated based on feedback to improve engagement
+I also think in product terms — problem discovery, MVP definition, and shipping — not just code.
 
 ---
 
