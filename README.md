@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Gajula Surya Teja</h1>
 <h3 align="center">
-Full-Stack & IoT Developer | AR • Web • Embedded
+Full-Stack Developer | Product • Web • Mobile
 </h3>
 
 # 💫 About Me
-I'm a **final-year Computer Science undergraduate** at **Vishnu Institute of Technology**, building real products across web, mobile, AR, and IoT — and learning product thinking along the way.
+I'm a **final-year Computer Science undergraduate** at **Vishnu Institute of Technology**, building real products across web and mobile — with a product mindset, from problem discovery to shipped MVP.
 
-I like taking an idea from a problem to a working system: hardware + backend + frontend, shipped and used by real people.
+I like taking an idea from a problem to a working product: backend + frontend, shipped and used by real people.
 
 ---
 
@@ -23,7 +23,7 @@ I like taking an idea from a problem to a working system: hardware + backend + f
 - **Languages:** C, Python, Java, JavaScript, TypeScript, C#, Dart
 - **Web / Mobile:** React, Next.js, Tailwind, Vite, Flutter, HTML, CSS
 - **Backend / Cloud:** Node.js, Express, Firebase (Auth, Firestore, Realtime DB, Storage), Python
-- **IoT & AR:** ESP8266 / ESP32, DHT11 / DHT22, Unity, AR Foundation, ARCore
+- **AR & Hardware:** Unity, AR Foundation, ARCore, ESP8266 / ESP32, DHT11 / DHT22
 - **Tools:** Git, GitHub, Figma
 
 ---
